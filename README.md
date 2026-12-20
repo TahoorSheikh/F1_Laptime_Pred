@@ -5,7 +5,7 @@
 
 This project explores Formula 1 lap-time prediction using FastF1 race data and machine learning.
 
-The current analysis focuses on a track- and driver-specific model for the **2026 Singapore Grand Prix**, using Max Verstappen's (VER) quick laps to predict lap duration based on:
+The current analysis focuses on a track and driver-specific model for the **2026 Singapore Grand Prix**, using Max Verstappen's (VER) quick laps to predict lap duration based on:
 
 - Tyre compound
 - Tyre life
@@ -20,7 +20,7 @@ The model uses scikit-learn's `GradientBoostingRegressor`.
 | Metric | Result |
 | :--- | ---: |
 | Mean Absolute Error (MAE) | 0.21365 s |
-| Mean Squared Error (MSE) | 0.08223 s² |
+| Mean Squared Error (MSE) | 0.08223 s |
 | Root Mean Squared Error (RMSE) | 0.28676 s |
 
 On the 55-row dataset, the model achieved an average absolute holdout error of approximately **0.21 seconds** and an RMSE of approximately **0.29 seconds**.
